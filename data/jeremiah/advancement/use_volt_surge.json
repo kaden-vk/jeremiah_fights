@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "using_item": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:magma_cream",
+            "predicates": {
+              "minecraft:custom_data": "{volt_surge:true}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "jeremiah:classes/pyro/abilities/volt_surge"
+    }
+  }

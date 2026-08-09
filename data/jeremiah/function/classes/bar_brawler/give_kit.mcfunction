@@ -7,10 +7,10 @@ item replace entity @s hotbar.0 with minecraft:stone_axe[minecraft:custom_name={
 item replace entity @s hotbar.1 with minecraft:stone_spear[minecraft:custom_name={text:'Enhanced Pool Cue',color:'dark_purple',bold:true,italic:false},minecraft:unbreakable={},minecraft:enchantments={"minecraft:lunge":1, knockback:2}] 1
 
 # Abilities
-item replace entity @s hotbar.2 with minecraft:dragon_breath[minecraft:custom_name={text:'Tequila Sunrise',color:'dark_purple',bold:true,italic:false},minecraft:unbreakable={}] 1
+item replace entity @s hotbar.2 with minecraft:dragon_breath[consumable={consume_seconds:1000000000},custom_data={tequila_sunrise:true},minecraft:custom_name={text:'Tequila Sunrise',color:'dark_purple',bold:true,italic:false},minecraft:unbreakable={}] 1
 
 # Tools/Consumables
-item replace entity @s hotbar.7 with minecraft:cod[minecraft:custom_name={text:'Big-Mouth Billy Bass',color:'dark_purple',bold:true,italic:false},minecraft:unbreakable={}] 1
+item replace entity @s hotbar.7 with minecraft:stick[consumable={consume_seconds:1000000000},custom_data={billy_bass:true},minecraft:custom_name={text:'Big-Mouth Billy Bass',color:'dark_purple',bold:true,italic:false},minecraft:unbreakable={}, item_model="cod"] 1
 item replace entity @s hotbar.8 with minecraft:golden_apple 2
 
 # Armor

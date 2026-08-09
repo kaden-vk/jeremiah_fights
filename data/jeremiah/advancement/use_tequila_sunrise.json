@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "using_item": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:dragon_breath",
+            "predicates": {
+              "minecraft:custom_data": "{tequila_sunrise:true}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "jeremiah:classes/bar_brawler/abilities/tequila_sunrise"
+    }
+  }

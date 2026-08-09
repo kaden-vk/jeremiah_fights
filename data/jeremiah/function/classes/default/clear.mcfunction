@@ -8,5 +8,6 @@ tag @s remove class_frostborn
 tag @s remove class_bar_brawler
 tag @s remove class_hillbilly
 
+advancement revoke @s everything
 effect clear @s
 clear @s
