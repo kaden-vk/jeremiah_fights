@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:bell",
+          "components": {
+            "minecraft:custom_data": {
+              "jf_item": "report_bug"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "jeremiah:death/inventory/report_bug"
+  }
+}

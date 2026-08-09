@@ -12,3 +12,5 @@ gamerule send_command_feedback false
 scoreboard objectives add jf_class dummy
 scoreboard objectives add jf_match dummy
 scoreboard objectives add jf_cooldown dummy
+scoreboard objectives add jf_deaths deathCount
+scoreboard objectives add jf_respawn_timer dummy

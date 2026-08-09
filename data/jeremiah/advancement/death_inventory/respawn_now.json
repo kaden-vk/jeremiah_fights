@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:netherite_upgrade_smithing_template",
+          "components": {
+            "minecraft:custom_data": "{jf_item:'respawn_now'}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "jeremiah:death/inventory/respawn_now"
+  }
+}
