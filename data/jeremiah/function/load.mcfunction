@@ -7,7 +7,8 @@ gamerule fire_spread_radius_around_player 0
 gamerule spawn_mobs false
 gamerule keep_inventory true
 gamerule command_block_output false
-gamerule send_command_feedback false
+gamerule send_command_feedback true
+gamerule immediate_respawn true
 
 scoreboard objectives add jf_class dummy
 scoreboard objectives add jf_match dummy
