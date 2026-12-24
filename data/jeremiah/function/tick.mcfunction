@@ -5,3 +5,4 @@ execute as @e[type=player,tag=jf_alive,tag=!jf_dead,scores={jf_deaths=1..}] at @
 
 # Class logic
 function jeremiah:classes/tick
+function jeremiah:death/tick
